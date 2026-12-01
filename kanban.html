@@ -59,7 +59,7 @@
 </head>
 <body>
 <div class="side">
-  <div class="brand"><b>需求看板总览</b><span>安-泛品精铺计划组 · 数据截至 2026-12-01 15:22</span></div>
+  <div class="brand"><b>需求看板总览</b><span>安-泛品精铺计划组 · 数据截至 2026-12-01 15:28</span></div>
   <div class="tree">
     <div class="item on" data-v="overview">📊 总览</div>
     <div class="grp" data-g>
@@ -103,6 +103,18 @@
     <div class="kpi orange"><div class="n">54</div><div class="t">泛品未实现需求数<br>取值：泛品需求中未上线且未暂停/关闭/驳回<br>产品处理中 38 条 · 已转研，待排期 12 条 · 已转研，研发中 4 条</div></div>
     <div class="kpi green"><div class="n">等级分布</div><div class="t">泛品未实现需求按等级分类<br>0 ×7 ｜ 1 ×18 ｜ 1.5 ×7 ｜ 2 ×7 ｜ 2.5 ×2 ｜ 3 ×1 ｜ 微小需求不排期 ×1 ｜ 需求纳入重构 ×10 ｜ (未填写) ×1</div></div>
   </div>
+  
+<style>
+.charts2{display:flex;gap:16px;margin-top:20px;flex-wrap:wrap}
+.chartbox{flex:1;min-width:320px;background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:16px 18px}
+.ctitle{font-weight:700;font-size:14px;color:#1f2937;margin-bottom:12px}
+.brow{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.blabel{width:110px;text-align:right;font-size:12px;color:#374151;flex-shrink:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.btrack{flex:1;background:#f3f4f6;border-radius:4px;height:18px;overflow:hidden}
+.bfill{height:100%;border-radius:4px}
+.bnum{width:34px;font-size:12px;font-weight:700;color:#111827;flex-shrink:0}
+</style>
+<div class="charts2"><div class="chartbox"><div class="ctitle">📊 未实现需求数 · 需求等级分布（共 54 条）</div><div class="brow"><div class="blabel">0</div><div class="btrack"><div class="bfill" style="width:38.9%;background:#e8590c"></div></div><div class="bnum">7</div></div><div class="brow"><div class="blabel">1</div><div class="btrack"><div class="bfill" style="width:100.0%;background:#e8590c"></div></div><div class="bnum">18</div></div><div class="brow"><div class="blabel">1.5</div><div class="btrack"><div class="bfill" style="width:38.9%;background:#e8590c"></div></div><div class="bnum">7</div></div><div class="brow"><div class="blabel">2</div><div class="btrack"><div class="bfill" style="width:38.9%;background:#e8590c"></div></div><div class="bnum">7</div></div><div class="brow"><div class="blabel">2.5</div><div class="btrack"><div class="bfill" style="width:11.1%;background:#e8590c"></div></div><div class="bnum">2</div></div><div class="brow"><div class="blabel">3</div><div class="btrack"><div class="bfill" style="width:5.6%;background:#e8590c"></div></div><div class="bnum">1</div></div><div class="brow"><div class="blabel">微小需求不排期</div><div class="btrack"><div class="bfill" style="width:5.6%;background:#e8590c"></div></div><div class="bnum">1</div></div><div class="brow"><div class="blabel">需求纳入重构</div><div class="btrack"><div class="bfill" style="width:55.6%;background:#e8590c"></div></div><div class="bnum">10</div></div><div class="brow"><div class="blabel">(未填写)</div><div class="btrack"><div class="bfill" style="width:5.6%;background:#e8590c"></div></div><div class="bnum">1</div></div></div><div class="chartbox"><div class="ctitle">👥 未实现需求数 · 产品负责人分布（共 54 条）</div><div class="brow"><div class="blabel">潘梦云</div><div class="btrack"><div class="bfill" style="width:100.0%;background:#1971c2"></div></div><div class="bnum">28</div></div><div class="brow"><div class="blabel">李年楠</div><div class="btrack"><div class="bfill" style="width:53.6%;background:#1971c2"></div></div><div class="bnum">15</div></div><div class="brow"><div class="blabel">吴云慧</div><div class="btrack"><div class="bfill" style="width:17.9%;background:#1971c2"></div></div><div class="bnum">5</div></div><div class="brow"><div class="blabel">薛小平</div><div class="btrack"><div class="bfill" style="width:10.7%;background:#1971c2"></div></div><div class="bnum">3</div></div><div class="brow"><div class="blabel">王三</div><div class="btrack"><div class="bfill" style="width:10.7%;background:#1971c2"></div></div><div class="bnum">3</div></div></div></div>
 </div>
 
 <div class="view" id="v-m11">
@@ -157,7 +169,7 @@
 </div>
 
 <div class="view" id="v-weekly">
-  <div class="topbar"><h1>🔄 每周进度同步需求</h1><span class="crumb">实时拉取 · 生成于 2026-12-01 15:22（双周与曼森核实）</span></div>
+  <div class="topbar"><h1>🔄 每周进度同步需求</h1><span class="crumb">实时拉取 · 生成于 2026-12-01 15:28（双周与曼森核实）</span></div>
   <div class="summary">主要筛选条件：<b>优先级 0和1 级 以及 微小需求无需排期</b>；状态为 <b>已转研-研发中 / 已转研-待排期</b>；按「预计上线时间 + 更新后预计上线时间」分三类：都有值 / 都为空 / 仅其一有值。</div>
   <h3>🟢 第一类：预计上线时间 和 更新后预计上线时间 都有值（4 条）</h3>
   <div class="card"><table><thead><tr><th>编号</th><th>优先级</th><th>状态</th><th>负责人</th><th>原预计上线</th><th>更新后预计上线</th><th>需求标题</th><th>所属组</th></tr></thead><tbody><tr><td><span class="mono">JH202607310001</span></td><td>1</td><td><span class="badge b-orange">已转研，待排期</span></td><td>潘梦云</td><td>2026-10-15</td><td><b>2026-10-30</b></td><td>精品标签无需校验销售中台维护的制造商信息</td><td>嘉</td></tr><tr><td><span class="mono">JH202603190003</span></td><td>1</td><td><span class="badge b-amber">已转研，研发中</span></td><td>潘梦云</td><td>2026-10-30</td><td><b>2026-12-04</b></td><td>海外仓采购发运相关模块取值与物流系统同步调整</td><td>安-泛品精铺计划组</td></tr><tr><td><span class="mono">JH202605130002</span></td><td>0</td><td><span class="badge b-orange">已转研，待排期</span></td><td>李年楠</td><td>2026-11-09</td><td><b>2026-12-11</b></td><td>海外中转备货单列表新增关联单号字段</td><td>安-泛品精铺计划组</td></tr><tr><td><span class="mono">JH202602120002</span></td><td>1</td><td><span class="badge b-orange">已转研，待排期</span></td><td>潘梦云</td><td>2026-06-29</td><td><b>2026-12-17</b></td><td>FBA清除列表-需要支持api创建清货类型的单据</td><td>安-泛品精铺计划组</td></tr></tbody></table></div>
